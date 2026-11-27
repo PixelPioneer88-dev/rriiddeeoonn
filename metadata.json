@@ -1,0 +1,6 @@
+{
+  "name": "RideOn — Your Ride, Your Way",
+  "description": "Karachi vehicle rental platform to browse cars and bikes, compare PKR daily rates, submit booking requests, and contact local rental providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
